@@ -1,0 +1,39 @@
+{
+  "events": [
+    {
+      "year": 1543,
+      "title": "Heliocentric model",
+      "field": "Astronomy"
+    },
+    {
+      "year": 1687,
+      "title": "Universal gravitation",
+      "field": "Physics"
+    },
+    {
+      "year": 1859,
+      "title": "Evolution by natural selection",
+      "field": "Biology"
+    },
+    {
+      "year": 1905,
+      "title": "Relativity papers",
+      "field": "Physics"
+    },
+    {
+      "year": 1928,
+      "title": "Penicillin observed",
+      "field": "Medicine"
+    },
+    {
+      "year": 1953,
+      "title": "DNA double helix",
+      "field": "Biology"
+    },
+    {
+      "year": 1969,
+      "title": "First Moon landing",
+      "field": "Astronomy"
+    }
+  ]
+}
